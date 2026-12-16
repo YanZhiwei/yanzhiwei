@@ -16,7 +16,7 @@ Five years at startups (B2B and overseas B2C), including RPA and IoT product wor
 | **[spawn-join](https://github.com/YanZhiwei/spawn-join)** | A Python monorepo for LLM apps: model configuration, LangChain adapters and controlled agent assembly, with per-package dependencies, tests and builds. |
 
 <!-- releases:start -->
-**Latest releases:** [speckit-delivery v0.9.1](https://github.com/YanZhiwei/speckit-delivery/releases/tag/v0.9.1) · 2026-12-13 | [spawn-join python-0.0.1.dev0](https://github.com/YanZhiwei/spawn-join/releases/tag/python-0.0.1.dev0) · 2026-11-27
+**Latest releases:** [speckit-delivery v0.10.1](https://github.com/YanZhiwei/speckit-delivery/releases/tag/v0.10.1) · 2026-12-16 | [spawn-join python-0.0.1.dev0](https://github.com/YanZhiwei/spawn-join/releases/tag/python-0.0.1.dev0) · 2026-11-27
 <!-- releases:end -->
 
 **Current stage:** speckit-delivery `0.8.x` · spawn-join early development

@@ -16,7 +16,7 @@
 | **[spawn-join](https://github.com/YanZhiwei/spawn-join)** | 把 LLM 应用的模型配置、LangChain 适配和 Agent 装配收进一个 Python monorepo，每个包独立依赖、测试和构建。 |
 
 <!-- releases:start -->
-**最近发布：** [speckit-delivery v0.9.1](https://github.com/YanZhiwei/speckit-delivery/releases/tag/v0.9.1) · 2026-12-13 ｜ [spawn-join python-0.0.1.dev0](https://github.com/YanZhiwei/spawn-join/releases/tag/python-0.0.1.dev0) · 2026-11-27
+**最近发布：** [speckit-delivery v0.10.1](https://github.com/YanZhiwei/speckit-delivery/releases/tag/v0.10.1) · 2026-12-16 ｜ [spawn-join python-0.0.1.dev0](https://github.com/YanZhiwei/spawn-join/releases/tag/python-0.0.1.dev0) · 2026-11-27
 <!-- releases:end -->
 
 **当前阶段：** speckit-delivery `0.8.x` · spawn-join 早期开发
